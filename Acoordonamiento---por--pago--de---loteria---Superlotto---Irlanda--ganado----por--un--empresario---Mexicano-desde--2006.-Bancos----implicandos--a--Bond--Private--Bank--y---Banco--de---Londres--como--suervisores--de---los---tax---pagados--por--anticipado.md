@@ -1,0 +1,2 @@
+Welcome to the R-genomics wiki!
+   Bond  Private  Bank  y   el  Banco  de  Londres     implicados  en    la   retencion  de    fondos  destinados  a   un   Mexicano   gador  de  la  loteria ,  incluso    solicitarosn  los  tax  pagados  por  adelantados   ya  que   la   operacion  seria  electronica ,   lo  curioso   del  caso  es  que    mismo  superlotto   los recomendo como  instituciones  serias     
